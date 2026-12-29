@@ -4,12 +4,25 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Família Ferreira Vieira</title>
-  <style>
-    body { font-family: system-ui, sans-serif; max-width: 40rem; margin: 4rem auto; padding: 0 1rem; line-height: 1.5; }
-  </style>
+  <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
-  <h1>Família Ferreira Vieira</h1>
-  <p>A árvore genealógica está em construção.</p>
+  <header class="topo">
+    <h1>Família Ferreira Vieira</h1>
+    <p class="ajuda">Carregue no <b>+</b> ao lado de cada pessoa para ver irmãos, filhos ou pais.</p>
+    <nav class="controlos" aria-label="Controlos da árvore">
+      <button type="button" id="menos-zoom" title="Afastar" aria-label="Afastar">−</button>
+      <button type="button" id="mais-zoom" title="Aproximar" aria-label="Aproximar">+</button>
+      <button type="button" id="centrar">Centrar</button>
+      <button type="button" id="expandir">Abrir tudo</button>
+      <button type="button" id="recolher">Fechar tudo</button>
+    </nav>
+  </header>
+  <div id="erros" class="erros" role="alert" hidden></div>
+  <main id="vista" class="vista">
+    <div id="arvore" class="arvore"></div>
+  </main>
+  <script src="dados/pessoas.js"></script>
+  <script src="arvore.js"></script>
 </body>
 </html>
